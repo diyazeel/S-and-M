@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel&family=Great+Vibes&display=swap" rel="stylesheet">
+<title>Shaily &amp; Malay — Wedding Invitation</title>
+<link rel="icon" href="favicon.png">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#efe4d3;font-family:Georgia,serif;color:#b5682c}
+body.locked{overflow:hidden}
+main{max-width:480px;margin:auto;overflow:hidden}
+img,video{display:block;width:100%}
+#cover{position:fixed;inset:0;z-index:5;background:#f1e2cf;cursor:pointer;transition:opacity .8s}
+#cover video{height:100%;max-width:480px;margin:auto;object-fit:cover}
+#cover.gone{opacity:0;pointer-events:none}
+.box{position:relative;container-type:inline-size}
+#heart{position:absolute;left:24.8%;top:30%;width:50.4%;aspect-ratio:544/486;clip-path:url(#hc);background:#fdeee2;display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:4.5cqw}
+#heart b{font-size:4cqw;font-weight:normal}
+#heart canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;transition:opacity .6s}
+#count{position:absolute;left:18.2%;top:83.6%;width:63.5%;height:10.7%;display:flex;gap:2.6cqw;text-align:center}
+#count div{flex:1;border:1px solid #efbfa5;border-radius:2cqw;background:#fbefe2;display:flex;flex-direction:column;justify-content:center}
+#count b{font-size:7cqw;font-weight:normal}
+#count small{font-size:2.4cqw;text-transform:uppercase}
+.map{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;text-decoration:none;color:#fff;background:#b5682c;border-radius:40px;padding:1cqw 3cqw;font:3.4cqw/1.4 Cinzel,Georgia,serif}
+#music{position:fixed;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;border:1px solid #b5682c;background:#fff6ea;color:#b5682c;font-size:20px}
+.t{position:absolute;left:0;width:100%;text-align:center;font-family:Cinzel,Georgia,serif;font-size:3.6cqw;line-height:1.45;color:#76501f}
+.s{font-family:"Great Vibes",cursive;color:#c06f2c;line-height:1.35}
+.t i{display:block;height:2.6cqw}.sm{font-size:3.3cqw}.big{font-size:13cqw}.head{font-size:9.5cqw}.mid{font-size:7.5cqw}
+#logo{position:absolute;top:50%;left:40%;width:20%}
+</style>
+</head>
+<body class="locked">
+
+<div id="cover" role="button" tabindex="0" aria-label="Tap to open">
+  <video id="opening" src="cover_opening.mp4" poster="cover.jpg" muted playsinline preload="auto"></video>
+</div>
+
+<main>
+<div class="box"><video id="swans" src="swans_arch.mp4" poster="swans_first.jpg" muted loop playsinline></video><div class="t s big" style="top:25.78%;">Shaily<br>&amp;<br>Malay</div></div>
+<div class="box"><img src="invite_0.jpg" alt="">
+<div class="t " style="top:19.28%; font-size: 3cqw;">With the blessings of <br>Shrinathjibava</div>
+<div class="t " style="top:28.03%; font-size: 3cqw;">The Shah and Ladhawala families<br>cordially invite you to grace the<br>auspicious wedding ceremony of<br>our children</div>
+<div class="t s big" style="top:41.70%; font-size: 12cqw;">Shaily</div>
+<div class="t " style="top:52.81%; font-size: 3cqw;">(Daughter of Smt. Kashmira &amp;<br>Shri Dhimant Shah)</div>
+<div class="t " style="top:59.21%;">With</div>
+<div class="t s big" style="top:63.13%; font-size: 12cqw;">Malay</div>
+<div class="t " style="top:74.23%; font-size: 3cqw;">(Son of Smt. Sweta &amp;<br>Shri Nilesh Ladhawala)</div>
+<div class="t " style="top:82.30%; font-size: 3cqw;">Your presence brings <br> warmth, blessings, and <br> cherished memories.</div>
+</div>
+<div class="box">
+    <img src="invite_1.jpg" alt="Save the Date">
+    <svg width="0" height="0" style="position:absolute"><clipPath id="hc" clipPathUnits="objectBoundingBox"><path d="M.5 .17C.42 0 .28 0 .24 0C.1 .02 0 .15 0 .31C0 .58 .26 .75 .5 1C.74 .75 1 .58 1 .31C1 .15 .9 .02 .76 0C.72 0 .58 0 .5 .17Z"/></clipPath></svg>
+    <div id="heart"><span>Monday</span><b>15.02.2027</b><span>FEBRUARY</span><canvas id="scratch" width="544" height="486"></canvas></div>
+    <div id="count">
+      <div><b id="d">00</b><small>Days</small></div>
+      <div><b id="h">00</b><small>Hours</small></div>
+      <div><b id="m">00</b><small>Minutes</small></div>
+      <div><b id="s">00</b><small>Seconds</small></div>
+    </div>
+  </div>
+  <div class="box"><img src="invite_2.jpg" alt=""><div class="t s head" style="top:11.64%;">Wedding Events<br>Timeline</div><div class="t s mid" style="top:80.33%;">Pre-Wedding Celebration</div></div>
+<div class="box"><img src="invite_3.jpg" alt=""><div class="t sm" style="top:2.02%;">Before the wedding bells ring,<br>let’s get together for a celebration<br>full of music, dancing,<br>laughter &amp; love.</div><div class="t " style="top:22.19%;">14th February, 2027 (Sunday)<i></i>Time:<br>7:00 PM onwards<i></i>Venue:<br>Bel Avenir Banquet (Rooftop),<br>Near Sentosa Greenland,<br>Bhadaj, Ahmedabad</div><div class="t s head" style="top:84.73%;">Ganesh Sthapan</div><a class="map" style="top:70.0%" target="_blank" href="https://q.me-qr.com/fjj6pcrx">View on Map</a></div>
+<div class="box"><img src="invite_4.jpg" alt=""><div class="t " style="top:1.71%;">15th February, 2027 (Monday)<i></i>Time:<br>11:00 AM<i></i>Venue:<br>Aagman Thal, Krupal Pathshala,<br>101, nr. Shivranjani Cross Road,<br>Satellite, Ahmedabad</div><div class="t s head" style="top:83.48%;">Wedding</div><a class="map" style="top:62.9%" target="_blank" href="https://q.me-qr.com/uzzzec3s">View on Map</a></div>
+<div class="box"><img src="invite_5.jpg" alt=""><div class="t " style="top:1.69%;">15th February, 2027 (Monday)<i></i>Hast Melap: 7:00 PM<i></i>Venue:<br>Arose Party Lawn,Karnavati Club <br> Road, Bopal, Ahmedabad</div><div class="t sm" style="top:85.58%;">We eagerly look forward to<br>welcoming you.</div><a class="map" style="top:48.0%" target="_blank" href="https://q.me-qr.com/dfwv7p7c">View on Map</a></div>
+<div class="box"><img src="invite_6.jpg" alt=""><div class="t s head" style="top:19.17%;">With love from</div><div class="t " style="top:32.86%;">The Shah and<br>Ladhawala families</div><div class="t s head" style="top:46.55%;">Shaily &amp; Malay</div></div>
+</main>
+
+<audio id="song" loop src="https://scroll-of-shehnai.lovable.app/__l5e/assets-v1/ffaaf719-5281-41df-8a03-21b146151f0d/song.mp3"></audio>
+<button id="music" aria-label="Play or pause music">♪</button>
+
+<script>
+const $ = id => document.getElementById(id);
+let opened = false;
+function reveal() {
+  $("cover").classList.add("gone");
+  document.body.classList.remove("locked");
+  $("swans").play().catch(() => {});
+}
+function openCard() {
+  if (opened) return;
+  opened = true;
+  $("song").play().catch(() => {});
+  $("opening").onended = reveal;
+  $("opening").play().catch(reveal);
+  setTimeout(reveal, 7000);
+}
+$("cover").onclick = openCard;
+$("cover").onkeydown = e => { if (e.key === "Enter") openCard(); };
+$("music").onclick = () => $("song").paused ? $("song").play() : $("song").pause();
+
+const target = new Date("2027-02-15T19:00:00+05:30");
+function tick() {
+  const t = Math.max(0, Math.floor((target - Date.now()) / 1000));
+  const v = { d: t / 86400, h: t / 3600 % 24, m: t / 60 % 60, s: t % 60 };
+  for (const k in v) $(k).textContent = String(Math.floor(v[k])).padStart(2, "0");
+}
+tick();
+setInterval(tick, 1000);
+const c = $("scratch"), x = c.getContext("2d");
+const g = x.createRadialGradient(272,200,20,272,243,330);
+g.addColorStop(0,"#fbd5c0"); g.addColorStop(1,"#e9a98a");
+x.fillStyle = g; x.fillRect(0,0,544,486);
+for (let i=0;i<350;i++) { x.fillStyle = i%2 ? "#fff4e6" : "#e8bd7c"; x.beginPath(); x.arc(Math.random()*544, Math.random()*486, Math.random()*4+1, 0, 7); x.fill(); }
+x.fillStyle = "#8a4527"; x.textAlign = "center";
+x.font = "bold 46px Georgia"; x.fillText("SCRATCH",272,220);
+x.font = "italic 30px Georgia"; x.fillText("to reveal the date",272,265);
+x.globalCompositeOperation = "destination-out";
+let strokes = 0;
+function scratch(e) {
+  const r = c.getBoundingClientRect();
+  x.beginPath();
+  x.arc((e.clientX-r.left)*544/r.width, (e.clientY-r.top)*486/r.height, 45, 0, 7);
+  x.fill();
+  if (++strokes > 60) { c.style.opacity = 0; c.style.pointerEvents = "none"; }
+}
+c.onpointerdown = e => { c.setPointerCapture(e.pointerId); scratch(e); };
+c.onpointermove = e => { if (e.buttons) scratch(e); };
+</script>
+<script>
+for(let i=0;i<30;i++){const p=document.createElement("span"),gold=i%2,z=gold?5:13;p.className="petal";
+p.style.cssText=`left:${Math.random()*100}%;width:${z}px;height:${z}px;background:${gold?"#e8bd5c":"#f4b9a6"};border-radius:${gold?"50%":"100% 0"};animation-duration:${7+Math.random()*8}s;animation-delay:-${Math.random()*15}s`;document.body.appendChild(p);}
+</script>
+<style>.petal{position:fixed;top:-20px;z-index:2;opacity:.7;pointer-events:none;animation:fall linear infinite}@keyframes fall{to{transform:translate(60px,110vh) rotate(360deg)}}</style>
+</body>
+</html>
