@@ -39,6 +39,17 @@ img,video{display:block;width:100%}
 
 <main>
 <div class="box"><video id="swans" src="swans_arch.mp4" poster="swans_first.jpg" muted loop playsinline></video><div class="t s big" style="top:25.78%;">Shaily<br>&amp;<br>Malay</div></div>
+<a id="scrollBtn" href="#" onclick="this.parentElement.nextElementSibling.scrollIntoView({behavior:'smooth'});return false">
+  Scroll for more<span></span>
+</a>
+<style>
+#scrollBtn{position:absolute;top:85%;left:0;right:0;margin:auto;width:40cqw;
+  text-align:center;text-decoration:none;color:#FFFFFF;
+  font:2.3cqw Cinzel,Georgia,serif;animation:bounce 1.6s infinite}
+#scrollBtn span{display:block;width:3cqw;height:3cqw;margin:1cqw auto 0;
+  border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg)}
+@keyframes bounce{50%{translate:0 2cqw}}
+</style>
 <div class="box"><img src="invite_0.jpg" alt="">
 <div class="t " style="top:19.28%; font-size: 3cqw;">With the blessings of <br>Shrinathjibava</div>
 <div class="t " style="top:28.03%; font-size: 3cqw;">The Shah and Ladhawala families<br>cordially invite you to grace the<br>auspicious wedding ceremony of<br>our children</div>
